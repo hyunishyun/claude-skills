@@ -37,7 +37,7 @@ Copied unchanged on 2026-10-06 from [antfu/skills](https://github.com/antfu/skil
 
 Only in JS/TS repos that already use them (see `user-instructions.md`); never for glasses Web Apps, which follow Meta's React + npm stack.
 
-**Parked** in `_parked/` (2026-10-06, not loaded — folders two levels deep are skipped): `nuxt`, `nitro`, `pinia`, `unocss`, `vitepress`. About 140 skills were loaded and the skill-description budget ran out (73 plugin skills showed no description), so unused skills wait here. To use one again: `git mv _parked/<name> .` and commit.
+**Removed** 2026-12-08: the parked `nuxt`, `nitro`, `pinia`, `unocss`, `vitepress` (unused; restore from git history before commit of that date if ever needed).
 
 ### Third-party: Android (for the glasses apps' phone side)
 
